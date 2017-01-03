@@ -35,7 +35,7 @@ Time to use our bot in Wizyroom and test it.
 
 1. Go to you Wizyroom account admin panel https://app.wizyroom.io/admin/integrations/chatbots
 2. Add chatbot
-3. Specify all required fields (Server URL will be the url of the deployed application on Heroku with **/chatbot**) example : https://wizyroom-sample-bot.herokuapp.com/chatbot
+3. Specify all required fields (Server URL is the url of the deployed application on Heroku with **/chatbot** at the end of URLs) example : https://wizyroom-sample-bot.herokuapp.com/chatbot
 4. Go to a room and invite your bot
 5. Mention your created bot and start a conversation
 
