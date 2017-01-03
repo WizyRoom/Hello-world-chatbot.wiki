@@ -6,12 +6,13 @@ WizyRoom-Sample-Bot is a Node.js [Wizyroom](https://app.wizyroom.io/secured/logi
 
 The application has very minimal dependencies and requirements aside from a typical Node.js stack.
 this will run the bot localy use **ngrok** to secure introspectable tunnels to your localhost webhook 
-* **Ngrok** is useful for developement to test your application before deploying it
 
 1. Simply clone this repository.
 2. Run the commande prompt.
 3. Install the dependencies via `npm install` under your project root file.
 3. Run the bot localy via `npm start` it will run on localhost:8080
+
+* **Ngrok** is useful for developement to test your application before deploying it.
 
 ## Deployment
 
