@@ -35,7 +35,7 @@ this will run the bot localy use **ngrok** to secure introspectable tunnels to y
 
 ♦ How to connect my bot to external services ?
 
-Check this [example](https://github.com/mahermahouachi/Weather_bot) to learn how to retrieve data from external services
+Check this [example](https://github.com/WizyRoom/1.weather-chatbot) to learn how to retrieve data from external services
 
 
 ## Deployment
